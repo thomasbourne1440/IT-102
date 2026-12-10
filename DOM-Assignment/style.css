@@ -1,0 +1,31 @@
+
+body {                              /* General body styling */
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 30px;
+}
+
+h1 {                                /* Main heading styling */
+    color: green;
+}
+
+h2 {                                /* Subheading styling */    
+    color: purple;
+}
+
+input {                             /* Input box styling */
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {                            /* Button styling */
+    background-color: purple;    
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+p {                                 /* Paragraph styling */ 
+    font-size: 16px;
+}
